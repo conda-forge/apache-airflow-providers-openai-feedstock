@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-openai
-  version: "2.2.0"
+  version: "3.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_openai-${{ version }}.tar.gz
-  sha256: 33502653a269089c7b842db90d058fd148083e7127768a5e4797e3502875c9ae
+  sha256: 07ce7520674061f38549b5da320e508c334dbce03bebe995cd7d16d75210992a
 
 build:
   noarch: python
@@ -19,7 +19,7 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - flit-core ==4.1.0
+    - flit-core ==4.2.0
   run:
     - python >=${{ python_min }}
     - apache-airflow >=2.11.0
